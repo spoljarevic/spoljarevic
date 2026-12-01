@@ -153,7 +153,7 @@
   <!-- Side panel -->
   <g font-family="'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace" fill="#a5b4cf">
     <text x="840" y="64" font-size="10" letter-spacing="4" fill="#4fbcff">NEURAL/PULSE/LATTICE</text>
-    <text x="840" y="82" font-size="10" letter-spacing="4" fill="#a5b4cf">v.2026.11 · ONLINE</text>
+    <text x="840" y="82" font-size="10" letter-spacing="4" fill="#a5b4cf">v.2026.12 · ONLINE</text>
 
     <g font-family="'Space Grotesk', system-ui, sans-serif" font-size="34" font-weight="700" fill="#fef3c7" letter-spacing="-0.5">
       <text x="840" y="132">Luca Matteo</text>
@@ -165,7 +165,7 @@
 
     <g transform="translate(840,236)" font-size="11" fill="#a5b4cf">
       <text x="0" y="0">public repos</text>     <text x="160" y="0" fill="#fef3c7">14</text>
-      <text x="0" y="20">contributions/yr</text> <text x="160" y="20" fill="#fef3c7">477</text>
+      <text x="0" y="20">contributions/yr</text> <text x="160" y="20" fill="#fef3c7">464</text>
       <text x="0" y="40">quadlet units</text>    <text x="160" y="40" fill="#fef3c7">73</text>
       <text x="0" y="60">ansible tasks</text>    <text x="160" y="60" fill="#fef3c7">486</text>
       <text x="0" y="80">lichess best</text>     <text x="160" y="80" fill="#fef3c7">1728 · corr</text>
