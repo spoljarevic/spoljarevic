@@ -79,7 +79,7 @@ Quadlets for the **Zammad** ticket system.
 
 Galaxy role adding the **CachyOS and BlackArch** repos to vanilla Arch.
 
-| commits · last 12 weeks | `······█▄····` |
+| commits · last 12 weeks | `······█·····` |
 |---|---:|
 | commits total | 6 |
 | last commit | 2026-11-03 |
@@ -107,7 +107,7 @@ Containerized **FreePBX 17** setup.
 
 My **Neovim** config and the rest of my desktop.
 
-| commits · last 12 weeks | `······█▄▄···` |
+| commits · last 12 weeks | `······█·▃···` |
 |---|---:|
 | commits total | 112 |
 | last commit | 2026-11-15 |
@@ -121,7 +121,7 @@ My **Neovim** config and the rest of my desktop.
 
 ![Codeberg activity over the last 12 months](./assets/stats-activity.svg)
 
-14 public repos · last push 2026-11-26 · rendered 2026-12-07 from the Codeberg and Lichess APIs
+14 public repos · last push 2026-11-26 · rendered 2026-12-08 from the Codeberg and Lichess APIs
 
 <details>
 <summary><strong>codebase</strong> · <code>13,601 lines · 73 quadlet units · 486 ansible tasks</code></summary>
