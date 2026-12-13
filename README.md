@@ -19,7 +19,7 @@ I automate infrastructure with Ansible and run it as rootless Podman containers.
 
 Reworked post-install playbook, currently in the **testing branch**.
 
-| commits · last 12 weeks | `·····█▁▁····` |
+| commits · last 12 weeks | `·····█▂·····` |
 |---|---:|
 | commits total | 53 |
 | last commit | 2026-11-08 |
@@ -64,7 +64,7 @@ Ansible role hardening **RHEL and Rocky Linux**.
 
 Quadlets for the **Zammad** ticket system.
 
-| commits · last 12 weeks | `·····▃█▃····` |
+| commits · last 12 weeks | `·····▂█·····` |
 |---|---:|
 | commits total | 11 |
 | last commit | 2026-11-08 |
@@ -93,7 +93,7 @@ Galaxy role adding the **CachyOS and BlackArch** repos to vanilla Arch.
 
 Containerized **FreePBX 17** setup.
 
-| commits · last 12 weeks | `·····▂█·····` |
+| commits · last 12 weeks | `·····█······` |
 |---|---:|
 | commits total | 11 |
 | last commit | 2026-11-01 |
@@ -107,11 +107,11 @@ Containerized **FreePBX 17** setup.
 
 My **Neovim** config and the rest of my desktop.
 
-| commits · last 12 weeks | `······█·▃···` |
+| commits · last 12 weeks | `·····▄█▄···▄` |
 |---|---:|
-| commits total | 112 |
-| last commit | 2026-11-15 |
-| language | nushell |
+| commits total | 113 |
+| last commit | 2026-12-12 |
+| language | shell |
 
 **Repo:** [Spoljarevic/Dotfiles](https://codeberg.org/Spoljarevic/Dotfiles/src/branch/master/nvim) · **Docs:** [kb.spoljarevic.sh/Other-Repos/Dotfiles/Neovim](https://kb.spoljarevic.sh/Other-Repos/Dotfiles/Neovim/)
 
@@ -121,22 +121,22 @@ My **Neovim** config and the rest of my desktop.
 
 ![Codeberg activity over the last 12 months](./assets/stats-activity.svg)
 
-14 public repos · last push 2026-11-26 · rendered 2026-12-12 from the Codeberg and Lichess APIs
+14 public repos · last push 2026-12-12 · rendered 2026-12-13 from the Codeberg and Lichess APIs
 
 <details>
-<summary><strong>codebase</strong> · <code>13,601 lines · 73 quadlet units · 486 ansible tasks</code></summary>
+<summary><strong>codebase</strong> · <code>9,280 lines · 73 quadlet units · 486 ansible tasks</code></summary>
 
 Non-empty lines across my public repos.
 
 | language | lines | share |
 |---|---:|---:|
-| yaml | 5,696 | 42% |
-| shell | 1,518 | 11% |
-| config | 1,331 | 10% |
-| nushell | 1,198 | 9% |
-| quadlet | 1,093 | 8% |
-| python | 950 | 7% |
-| other | 1,815 | 13% |
+| yaml | 5,696 | 61% |
+| shell | 1,394 | 15% |
+| quadlet | 1,093 | 12% |
+| python | 827 | 9% |
+| toml | 94 | 1% |
+| terraform | 83 | 1% |
+| other | 93 | 1% |
 
 </details>
 
