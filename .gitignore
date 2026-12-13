@@ -1,0 +1,6 @@
+# Tool caches
+.ruff_cache/
+
+# Claude Code
+CLAUDE.md
+.claude/settings.local.json
