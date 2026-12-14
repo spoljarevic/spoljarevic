@@ -19,10 +19,10 @@ I automate infrastructure with Ansible and run it as rootless Podman containers.
 
 Reworked post-install playbook, currently in the **testing branch**.
 
-| commits · last 12 weeks | `·····█▂·····` |
+| commits · last 12 weeks | `·····█▁····▁` |
 |---|---:|
-| commits total | 53 |
-| last commit | 2026-11-08 |
+| commits total | 54 |
+| last commit | 2026-12-13 |
 | language | python |
 
 **Repo:** [Spoljarevic/Arch_Linux_Post-Install_Automation](https://codeberg.org/Spoljarevic/Arch_Linux_Post-Install_Automation) · **Docs:** [kb.spoljarevic.sh/Big-Projects/Arch-Linux-Post-Install-Automation](https://kb.spoljarevic.sh/Big-Projects/Arch-Linux-Post-Install-Automation/)
@@ -34,10 +34,10 @@ Reworked post-install playbook, currently in the **testing branch**.
 
 Rootless Grafana monitoring stack as **Podman Quadlets**.
 
-| commits · last 12 weeks | `·····██·····` |
+| commits · last 12 weeks | `·····█·····▄` |
 |---|---:|
-| commits total | 7 |
-| last commit | 2026-11-02 |
+| commits total | 8 |
+| last commit | 2026-12-13 |
 | language | shell |
 
 **Repo:** [Spoljarevic/Grafana-Server-Monitoring](https://codeberg.org/Spoljarevic/Grafana-Server-Monitoring)
@@ -49,10 +49,10 @@ Rootless Grafana monitoring stack as **Podman Quadlets**.
 
 Ansible role hardening **RHEL and Rocky Linux**.
 
-| commits · last 12 weeks | `·····█▄·····` |
+| commits · last 12 weeks | `·····█·····▃` |
 |---|---:|
-| commits total | 5 |
-| last commit | 2026-11-02 |
+| commits total | 6 |
+| last commit | 2026-12-13 |
 | language | shell |
 
 **Repo:** [Spoljarevic/ansible-galaxy-rhel-based-hardening](https://codeberg.org/Spoljarevic/ansible-galaxy-rhel-based-hardening)
@@ -64,10 +64,10 @@ Ansible role hardening **RHEL and Rocky Linux**.
 
 Quadlets for the **Zammad** ticket system.
 
-| commits · last 12 weeks | `·····▂█·····` |
+| commits · last 12 weeks | `·····▆█····▃` |
 |---|---:|
-| commits total | 11 |
-| last commit | 2026-11-08 |
+| commits total | 12 |
+| last commit | 2026-12-13 |
 | language | shell |
 
 **Repo:** [Spoljarevic/Zammad-Podman-Quadlets](https://codeberg.org/Spoljarevic/Zammad-Podman-Quadlets) · **Docs:** [kb.spoljarevic.sh/Big-Projects/Zammad-Podman-Quadlets](https://kb.spoljarevic.sh/Big-Projects/Zammad-Podman-Quadlets/)
@@ -79,10 +79,10 @@ Quadlets for the **Zammad** ticket system.
 
 Galaxy role adding the **CachyOS and BlackArch** repos to vanilla Arch.
 
-| commits · last 12 weeks | `·····▄█·····` |
+| commits · last 12 weeks | `·····█▄····▄` |
 |---|---:|
-| commits total | 6 |
-| last commit | 2026-11-03 |
+| commits total | 7 |
+| last commit | 2026-12-13 |
 
 **Repo:** [Spoljarevic/ansible-galaxy-archlinux-repomanager](https://codeberg.org/Spoljarevic/ansible-galaxy-archlinux-repomanager) · **Docs:** [galaxy.ansible.com/ui/standalone/roles/spoljarevic/archlinux-repomanager/documentation](https://galaxy.ansible.com/ui/standalone/roles/spoljarevic/archlinux-repomanager/documentation/)
 
@@ -93,10 +93,10 @@ Galaxy role adding the **CachyOS and BlackArch** repos to vanilla Arch.
 
 Containerized **FreePBX 17** setup.
 
-| commits · last 12 weeks | `·····█······` |
+| commits · last 12 weeks | `·····█·····▂` |
 |---|---:|
-| commits total | 11 |
-| last commit | 2026-11-01 |
+| commits total | 12 |
+| last commit | 2026-12-13 |
 
 **Repo:** [Spoljarevic/FreePBX-17-Container](https://codeberg.org/Spoljarevic/FreePBX-17-Container) · **Docs:** [kb.spoljarevic.sh/Big-Projects/FreePBX-17-Docker-Setup](https://kb.spoljarevic.sh/Big-Projects/FreePBX-17-Docker-Setup/)
 
@@ -107,10 +107,10 @@ Containerized **FreePBX 17** setup.
 
 My **Neovim** config and the rest of my desktop.
 
-| commits · last 12 weeks | `·····▄█▄···▄` |
+| commits · last 12 weeks | `·····█▄▄···█` |
 |---|---:|
-| commits total | 113 |
-| last commit | 2026-12-12 |
+| commits total | 114 |
+| last commit | 2026-12-13 |
 | language | shell |
 
 **Repo:** [Spoljarevic/Dotfiles](https://codeberg.org/Spoljarevic/Dotfiles/src/branch/master/nvim) · **Docs:** [kb.spoljarevic.sh/Other-Repos/Dotfiles/Neovim](https://kb.spoljarevic.sh/Other-Repos/Dotfiles/Neovim/)
@@ -121,22 +121,22 @@ My **Neovim** config and the rest of my desktop.
 
 ![Codeberg activity over the last 12 months](./assets/stats-activity.svg)
 
-14 public repos · last push 2026-12-12 · rendered 2026-12-13 from the Codeberg and Lichess APIs
+14 public repos · last push 2026-12-13 · rendered 2026-12-14 from the Codeberg and Lichess APIs
 
 <details>
-<summary><strong>codebase</strong> · <code>9,280 lines · 73 quadlet units · 486 ansible tasks</code></summary>
+<summary><strong>codebase</strong> · <code>9,299 lines · 73 quadlet units · 494 ansible tasks</code></summary>
 
 Non-empty lines across my public repos.
 
 | language | lines | share |
 |---|---:|---:|
-| yaml | 5,696 | 61% |
-| shell | 1,394 | 15% |
+| yaml | 5,735 | 62% |
+| shell | 1,375 | 15% |
 | quadlet | 1,093 | 12% |
 | python | 827 | 9% |
 | toml | 94 | 1% |
 | terraform | 83 | 1% |
-| other | 93 | 1% |
+| other | 92 | 1% |
 
 </details>
 
@@ -150,9 +150,9 @@ Non-empty lines across my public repos.
 | blitz | 1222 | 133 |
 | bullet | 1402 | 18 |
 | correspondence | 1728 | 22 |
-| puzzle | 1714 | 187 |
+| puzzle | 1752 | 191 |
 
-529 games · 53% win rate · [@Spoljarevic on lichess](https://lichess.org/@/Spoljarevic)
+531 games · 53% win rate · [@Spoljarevic on lichess](https://lichess.org/@/Spoljarevic)
 
 </details>
 
