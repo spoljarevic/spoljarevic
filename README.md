@@ -64,7 +64,7 @@ Ansible role hardening **RHEL and Rocky Linux**.
 
 Quadlets for the **Zammad** ticket system.
 
-| commits · last 12 weeks | `·····▆█····▃` |
+| commits · last 12 weeks | `·····█▆····▃` |
 |---|---:|
 | commits total | 12 |
 | last commit | 2026-12-13 |
@@ -121,7 +121,7 @@ My **Neovim** config and the rest of my desktop.
 
 ![Codeberg activity over the last 12 months](./assets/stats-activity.svg)
 
-17 public repos · last push 2026-12-14 · rendered 2026-12-15 from the Codeberg and Lichess APIs
+17 public repos · last push 2026-12-15 · rendered 2026-12-16 from the Codeberg and Lichess APIs
 
 <details>
 <summary><strong>codebase</strong> · <code>15,139 lines · 73 quadlet units · 567 ansible tasks</code></summary>
