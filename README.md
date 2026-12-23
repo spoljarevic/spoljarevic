@@ -64,7 +64,7 @@ Ansible role hardening **RHEL and Rocky Linux**.
 
 Quadlets for the **Zammad** ticket system.
 
-| commits · last 12 weeks | `····▆█····▃·` |
+| commits · last 12 weeks | `····█▆····▃·` |
 |---|---:|
 | commits total | 12 |
 | last commit | 2026-12-13 |
@@ -121,22 +121,22 @@ My **Neovim** config and the rest of my desktop.
 
 ![Codeberg activity over the last 12 months](./assets/stats-activity.svg)
 
-17 public repos · last push 2026-12-21 · rendered 2026-12-22 from the Codeberg and Lichess APIs
+17 public repos · last push 2026-12-23 · rendered 2026-12-23 from the Codeberg and Lichess APIs
 
 <details>
-<summary><strong>codebase</strong> · <code>15,267 lines · 73 quadlet units · 574 ansible tasks</code></summary>
+<summary><strong>codebase</strong> · <code>13,593 lines · 73 quadlet units · 574 ansible tasks</code></summary>
 
 Non-empty lines across my public repos.
 
 | language | lines | share |
 |---|---:|---:|
-| yaml | 6,788 | 44% |
-| shell | 3,327 | 22% |
-| javascript | 2,951 | 19% |
-| quadlet | 1,093 | 7% |
-| python | 827 | 5% |
-| toml | 96 | 1% |
-| other | 185 | 1% |
+| yaml | 6,018 | 44% |
+| shell | 3,147 | 23% |
+| javascript | 2,951 | 22% |
+| quadlet | 1,093 | 8% |
+| python | 197 | 1% |
+| terraform | 83 | 1% |
+| other | 104 | 1% |
 
 </details>
 
