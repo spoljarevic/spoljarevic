@@ -34,7 +34,7 @@ Reworked post-install playbook, currently in the **testing branch**.
 
 Rootless Grafana monitoring stack as **Podman Quadlets**.
 
-| commits · last 12 weeks | `····█·····▄·` |
+| commits · last 12 weeks | `···██·····█·` |
 |---|---:|
 | commits total | 8 |
 | last commit | 2026-12-13 |
@@ -93,7 +93,7 @@ Galaxy role adding the **CachyOS and BlackArch** repos to vanilla Arch.
 
 Containerized **FreePBX 17** setup.
 
-| commits · last 12 weeks | `····█·····▂·` |
+| commits · last 12 weeks | `···▂█·····▂·` |
 |---|---:|
 | commits total | 12 |
 | last commit | 2026-12-13 |
@@ -107,7 +107,7 @@ Containerized **FreePBX 17** setup.
 
 My **Neovim** config and the rest of my desktop.
 
-| commits · last 12 weeks | `····█·▃···▆·` |
+| commits · last 12 weeks | `····█·▃··▃▃·` |
 |---|---:|
 | commits total | 114 |
 | last commit | 2026-12-13 |
@@ -121,7 +121,7 @@ My **Neovim** config and the rest of my desktop.
 
 ![Codeberg activity over the last 12 months](./assets/stats-activity.svg)
 
-17 public repos · last push 2026-12-23 · rendered 2026-12-25 from the Codeberg and Lichess APIs
+17 public repos · last push 2026-12-23 · rendered 2026-12-26 from the Codeberg and Lichess APIs
 
 <details>
 <summary><strong>codebase</strong> · <code>15,267 lines · 73 quadlet units · 574 ansible tasks</code></summary>
